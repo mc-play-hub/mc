@@ -4,28 +4,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
   <style>
     body, iframe { margin: 0; width: 100vw; height: 100vh; border: 0; overflow: hidden; background: #000; }
-    button { position: fixed; z-index: 9; background: rgba(0,0,0,0.65); color: #fff; border: 2px solid #fff; border-radius: 12px; font-weight: bold; touch-action: manipulation; }
-    #esc { top: 15px; left: 15px; padding: 10px 15px; }
-    #rclick { bottom: 25px; right: 25px; width: 84px; height: 84px; border-radius: 50%; }
   </style>
 </head>
 <body>
-<iframe id="f" src="https://raw.githack.com/MilkdromedaStudios/all-of-eaglercraft/main/ArchMC%20Eaglercraft%2026.3.html"></iframe>
-  <button id="esc">ESC</button>
-  <button id="rclick">USE / PLACE</button>
-  <script>
-    const f = document.getElementById('f');
-    const c = () => f.contentDocument.querySelector('canvas');
-    const mouse = (t, b) => c()?.dispatchEvent(new MouseEvent(t, { bubbles: true, button: b }));
-    const key = (t) => c()?.dispatchEvent(new KeyboardEvent(t, { bubbles: true, key: 'Escape', keyCode: 27 }));
-    f.onload = () => {
-      f.contentDocument.ontouchstart = () => mouse('mousedown', 0);
-      f.contentDocument.ontouchend = () => mouse('mouseup', 0);
-    };
-    rclick.ontouchstart = (e) => { e.preventDefault(); mouse('mousedown', 2); };
-    rclick.ontouchend = (e) => { e.preventDefault(); mouse('mouseup', 2); };
-    esc.ontouchstart = (e) => { e.preventDefault(); key('keydown'); };
-    esc.ontouchend = (e) => { e.preventDefault(); key('keyup'); };
-  </script>
+  <iframe id="f" src="https://raw.githack.com/MilkdromedaStudios/all-of-eaglercraft/main/ArchMC%20Eaglercraft%2026.3.html"></iframe>
 </body>
 </html>
